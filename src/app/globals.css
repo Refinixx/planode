@@ -1,0 +1,537 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #14142b;
+  --color-ink-soft: #4c4c67;
+  --color-muted: #7c7c95;
+  --color-line: #eae7f2;
+  --color-line-strong: #dcd7ea;
+  --color-canvas: #f7f6fb;
+  --color-cream: #f8f4ec;
+  --color-paper: #ffffff;
+  --color-primary: #5b4bff;
+  --color-primary-deep: #4032d8;
+  --color-primary-soft: #ece9ff;
+  --color-coral: #ff7a59;
+  --color-amber: #ffc94a;
+  --color-mint: #17b897;
+  --color-mint-soft: #dff7ee;
+  --color-sky: #54b8ff;
+  --color-rose: #ff6fa5;
+  --color-plum: #8b5cf6;
+
+  --shadow-soft: 0 20px 48px -34px rgba(35, 26, 90, 0.22);
+  --shadow-card: 0 12px 30px -24px rgba(35, 26, 90, 0.18);
+  --shadow-float: 0 14px 34px -22px rgba(35, 26, 90, 0.24);
+  --radius-4xl: 2rem;
+  --radius-5xl: 2.5rem;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-slow: float 9s ease-in-out infinite;
+  --animate-pulse-ring: pulse-ring 2.2s ease-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html {
+  scroll-padding-top: 96px;
+  background: #ffffff;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  outline-color: var(--color-primary);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9c9cb2;
+}
+
+.font-display {
+  letter-spacing: -0.035em;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Slanted editorial accent paired with Poppins bold - the Planode display signature. */
+.display-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.wordmark {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  text-transform: none;
+}
+
+.dotted-underline {
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--color-coral) 0,
+    var(--color-coral) 10px,
+    transparent 10px,
+    transparent 17px
+  );
+  background-repeat: no-repeat;
+  background-size: 100% 4px;
+  background-position: 0 100%;
+  padding-bottom: 6px;
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgba(20, 20, 43, 0.1) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+.dot-grid-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+.card-lift {
+  transition:
+    transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1),
+    box-shadow 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-float);
+  border-color: #d9d3ef;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-slim {
+  scrollbar-width: thin;
+  scrollbar-color: #d9d4eb transparent;
+}
+
+.scroll-slim::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scroll-slim::-webkit-scrollbar-thumb {
+  background: #d9d4eb;
+  border-radius: 999px;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.45s ease both;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.glass-dark {
+  background: rgba(20, 20, 43, 0.82);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.hero-gradient {
+  background: #f4f2fc;
+}
+
+.aurora {
+  background:
+    radial-gradient(circle at 20% 20%, #ffb86b 0%, transparent 42%),
+    radial-gradient(circle at 85% 20%, #ff7a59 0%, transparent 46%),
+    radial-gradient(circle at 70% 90%, #8b5cf6 0%, transparent 55%),
+    linear-gradient(135deg, #ffd36b 0%, #ff8a65 42%, #b56bff 100%);
+}
+
+.badge-dot::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+  display: inline-block;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.certificate-paper {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(255, 201, 74, 0.15), transparent 30%),
+    radial-gradient(circle at 90% 90%, rgba(91, 75, 255, 0.12), transparent 35%),
+    #fffdf8;
+}
+
+/* ----------------------------------------------------------------------------
+   Reviews marquee
+   ---------------------------------------------------------------------------- */
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-left var(--marquee-duration, 46s) linear infinite;
+}
+
+.marquee-track.is-reverse {
+  animation-name: marquee-right;
+}
+
+.marquee-group:hover .marquee-track {
+  animation-play-state: paused !important;
+}
+
+@keyframes marquee-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ----------------------------------------------------------------------------
+   Interactive calendar
+   ---------------------------------------------------------------------------- */
+@keyframes calNext {
+  from {
+    opacity: 0;
+    transform: translateX(26px) scale(0.985);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes calPrev {
+  from {
+    opacity: 0;
+    transform: translateX(-26px) scale(0.985);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes calPop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes calFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes barGrow {
+  from {
+    transform: scaleY(0.25);
+    opacity: 0;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.cal-anim-next {
+  animation: calNext 0.46s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cal-anim-prev {
+  animation: calPrev 0.46s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cal-pop {
+  animation: calPop 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cal-float {
+  animation: calFloat 5.5s ease-in-out infinite;
+}
+
+.cal-bar {
+  transform-origin: bottom;
+  animation: barGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ----------------------------------------------------------------------------
+   Video hero
+   ---------------------------------------------------------------------------- */
+.video-hero-mask {
+  background:
+    linear-gradient(100deg, rgba(9, 11, 24, 0.94) 0%, rgba(9, 11, 24, 0.82) 36%, rgba(9, 11, 24, 0.42) 68%, rgba(9, 11, 24, 0.55) 100%),
+    radial-gradient(circle at 82% 18%, rgba(91, 75, 255, 0.25), transparent 45%);
+}
+
+.video-hero-fade {
+  animation: heroVideoFade 1.1s ease both;
+}
+
+@keyframes heroVideoFade {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Pinned scroll-stack cards */
+.stack-card {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* ----------------------------------------------------------------------------
+   Animated card imagery
+   A gentle, continuous drift keeps card art alive; hovering snaps to a clean zoom.
+   ---------------------------------------------------------------------------- */
+@keyframes mediaDrift {
+  0% {
+    transform: scale(1.035) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(-1.6%, -1.2%, 0);
+  }
+  100% {
+    transform: scale(1.05) translate3d(1.2%, -0.6%, 0);
+  }
+}
+
+.media-anim img {
+  animation: mediaDrift 13s ease-in-out infinite alternate;
+  animation-play-state: paused;
+  transition:
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.6s ease;
+}
+
+.media-anim.motion-live img {
+  animation-play-state: running;
+  will-change: transform;
+}
+
+/* Decorative motion only runs near the viewport (see MotionGate). */
+.animate-float,
+.animate-float-slow,
+.blob-drift,
+.spin-slow,
+.cal-float {
+  animation-play-state: paused;
+}
+
+.motion-live.animate-float,
+.motion-live.animate-float-slow,
+.motion-live.blob-drift,
+.motion-live.spin-slow,
+.motion-live.cal-float {
+  animation-play-state: running;
+  will-change: transform;
+}
+
+.marquee-group:not(.motion-live) .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-group.motion-live .marquee-track {
+  animation-play-state: running;
+}
+
+.marquee-group:hover .marquee-track {
+  animation-play-state: paused !important;
+}
+
+.group:hover .media-anim img,
+.media-anim:hover img {
+  animation: none;
+  transform: scale(1.085);
+}
+
+/* Subtle entrance for interactive step panels */
+.animate-panel-in {
+  animation: panelIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Modern select dropdown panel */
+@keyframes dropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.dropdown-panel {
+  animation: dropdownIn 0.16s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: top center;
+  will-change: transform, opacity;
+}
+
+.dropdown-panel.origin-top-right {
+  transform-origin: top right;
+}
+
+.dropdown-panel.origin-bottom-right {
+  transform-origin: bottom right;
+}
+
+/* Soft floating dots used on the About / Partners canvases */
+@keyframes driftBlob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+.blob-drift {
+  animation: driftBlob 11s ease-in-out infinite;
+}
+
+/* Slow rotation for decorative hero rings */
+.spin-slow {
+  animation: spinSlow 26s linear infinite;
+}
+
+@keyframes spinSlow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  .media-anim img {
+    animation: none !important;
+    transform: none !important;
+  }
+}

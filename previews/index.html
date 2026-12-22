@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Planode &lt;em&gt;— learn without limits, previewed.&lt;/em&gt;</title>
+<link rel="icon" href="assets/icon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#14142b; --soft:#5b6472; --line:#e7e7f2; --bg:#f7f7fb; --accent:#5b4bff; --accent2:#14142b; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; -webkit-font-smoothing:antialiased; }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:28px 28px 26px; position:relative; overflow:hidden; }
+  header::before { content:""; position:absolute; inset:0 0 auto 0; height:5px; background:linear-gradient(90deg,var(--accent) 0%,var(--accent) 72%,var(--accent2) 72%,var(--accent2) 100%); }
+  .inner { max-width:1480px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:22px; }
+  .brand { display:flex; align-items:center; gap:12px; }
+  .brand img { height:42px; width:auto; display:block; }
+  .brand .name { font-family:"Playfair Display", Georgia, serif; font-size:26px; font-weight:600; letter-spacing:-.02em; }
+  h1 { margin:18px 0 8px; font-family:"Playfair Display", Georgia, serif; font-size:clamp(30px, 3.2vw, 42px); font-weight:600; letter-spacing:-.025em; line-height:1.04; }
+  h1 em { color:var(--accent); font-style:italic; }
+  header p { margin:0; max-width:720px; color:var(--soft); font-size:13.5px; line-height:1.68; }
+  .stats { display:flex; flex-wrap:wrap; gap:8px; }
+  .stat { border:1px solid var(--line); background:var(--bg); border-radius:999px; padding:8px 13px; font-size:10.5px; font-weight:800; color:var(--accent); letter-spacing:.03em; }
+  main { max-width:1480px; margin:0 auto; padding:28px 28px 64px; }
+  .extras { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:8px; }
+  .btn { display:inline-flex; align-items:center; gap:7px; border-radius:999px; background:var(--accent); color:#fff; padding:11px 18px; font-size:11.5px; font-weight:800; text-decoration:none; border:1px solid var(--accent); }
+  .btn.ghost { background:#fff; color:var(--ink); border-color:var(--line); }
+  .group { margin-top:34px; }
+  .group h2 { margin:0 0 15px; font-size:16px; font-weight:800; letter-spacing:-.01em; display:flex; align-items:center; gap:9px; }
+  .group h2 span { font-size:10px; font-weight:800; color:var(--accent); background:#fff; border:1px solid var(--line); border-radius:999px; padding:4px 9px; }
+  .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); align-items:start; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:11px; box-shadow:0 24px 48px -38px rgba(20,20,43,.35); transition:transform .2s, box-shadow .2s; }
+  .card:hover { transform:translateY(-2px); box-shadow:0 30px 56px -38px rgba(20,20,43,.45); }
+  .shot { display:block; border-radius:15px; border:1px solid var(--line); overflow:hidden; background:var(--bg); }
+  .shot img { display:block; width:100%; height:auto; max-height:560px; object-fit:cover; object-position:top center; }
+  .cap { display:flex; flex-direction:column; gap:2px; padding:11px 4px 3px; }
+  .cap strong { font-size:12.5px; font-weight:800; }
+  .cap span { font-size:9.5px; font-weight:600; color:var(--soft); overflow-wrap:anywhere; }
+  footer { margin-top:48px; padding:28px; background:var(--ink); color:rgba(255,255,255,.62); font-size:11.5px; line-height:1.7; }
+  footer .foot { max-width:1480px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; align-items:center; }
+  footer strong { color:#fff; }
+  @media (max-width:640px) { header { padding:22px 18px 20px; } main { padding:20px 16px 48px; } .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <div>
+      <div class="brand"></div>
+      <h1>Planode <em>— learn without limits, previewed.</em></h1>
+      <p>Planode is an independent multi-institution learning marketplace and LMS — white editorial design, learner, tutor and admin workspaces, verified certificates, and its own installable offline-ready PWA with automatic updates.</p>
+    </div>
+    <div class="stats">
+      <span class="stat">Standalone site</span>
+      <span class="stat">Installable PWA</span>
+      <span class="stat">Offline preview</span>
+    </div>
+  </div>
+</header>
+<main>
+
+    <section class="group">
+      <h2>Installable PWA — download &amp; install page <span>2</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="shot" href="./download-desktop.png" target="_blank" rel="noreferrer">
+          <img src="./download-desktop.png" alt="Planode PWA download page" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Planode PWA download page</strong><span>./download-desktop.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./download-mobile.png" target="_blank" rel="noreferrer">
+          <img src="./download-mobile.png" alt="Planode PWA download page — mobile" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Planode PWA download page — mobile</strong><span>./download-mobile.png</span></div>
+      </article>
+      </div>
+    </section>
+    <section class="group">
+      <h2>Latest homepage &amp; public site <span>12</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="shot" href="./v9/marquee-1920.png" target="_blank" rel="noreferrer">
+          <img src="./v9/marquee-1920.png" alt="Marquee 1920" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Marquee 1920</strong><span>./v9/marquee-1920.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./v8/home-top.png" target="_blank" rel="noreferrer">
+          <img src="./v8/home-top.png" alt="Home Top" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Home Top</strong><span>./v8/home-top.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./v7/d-home-top.png" target="_blank" rel="noreferrer">
+          <img src="./v7/d-home-top.png" alt="Home Top" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Home Top</strong><span>./v7/d-home-top.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./landing-desktop.png" target="_blank" rel="noreferrer">
+          <img src="./landing-desktop.png" alt="Landing Desktop" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Landing Desktop</strong><span>./landing-desktop.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./landing-mobile.png" target="_blank" rel="noreferrer">
+          <img src="./landing-mobile.png" alt="Landing Mobile" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Landing Mobile</strong><span>./landing-mobile.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./mobile-home-top.png" target="_blank" rel="noreferrer">
+          <img src="./mobile-home-top.png" alt="Mobile Home Top" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Mobile Home Top</strong><span>./mobile-home-top.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./hero-view.png" target="_blank" rel="noreferrer">
+          <img src="./hero-view.png" alt="Hero View" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Hero View</strong><span>./hero-view.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./v9/faq-home.png" target="_blank" rel="noreferrer">
+          <img src="./v9/faq-home.png" alt="Faq Home" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Faq Home</strong><span>./v9/faq-home.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./v9/faq-mobile.png" target="_blank" rel="noreferrer">
+          <img src="./v9/faq-mobile.png" alt="Faq Mobile" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Faq Mobile</strong><span>./v9/faq-mobile.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./v8/about.png" target="_blank" rel="noreferrer">
+          <img src="./v8/about.png" alt="About" loading="lazy" />
+        </a>
+        <div class="cap"><strong>About</strong><span>./v8/about.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./v8/reviews.png" target="_blank" rel="noreferrer">
+          <img src="./v8/reviews.png" alt="Reviews" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Reviews</strong><span>./v8/reviews.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="./v8/faq.png" target="_blank" rel="noreferrer">
+          <img src="./v8/faq.png" alt="Faq" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Faq</strong><span>./v8/faq.png</span></div>
+      </article>
+      </div>
+    </section>
+    <section class="group">
+      <h2>Public pages — desktop &amp; mobile <span>20</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="shot" href="public/d-certificate.png" target="_blank" rel="noreferrer">
+          <img src="public/d-certificate.png" alt="Certificate" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Certificate</strong><span>public/d-certificate.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-checkout-gate.png" target="_blank" rel="noreferrer">
+          <img src="public/d-checkout-gate.png" alt="Checkout Gate" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Checkout Gate</strong><span>public/d-checkout-gate.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-community.png" target="_blank" rel="noreferrer">
+          <img src="public/d-community.png" alt="Community" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Community</strong><span>public/d-community.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-course-detail.png" target="_blank" rel="noreferrer">
+          <img src="public/d-course-detail.png" alt="Course Detail" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Course Detail</strong><span>public/d-course-detail.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-courses.png" target="_blank" rel="noreferrer">
+          <img src="public/d-courses.png" alt="Courses" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Courses</strong><span>public/d-courses.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-institution-detail.png" target="_blank" rel="noreferrer">
+          <img src="public/d-institution-detail.png" alt="Institution Detail" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Institution Detail</strong><span>public/d-institution-detail.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-institutions.png" target="_blank" rel="noreferrer">
+          <img src="public/d-institutions.png" alt="Institutions" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Institutions</strong><span>public/d-institutions.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-pricing.png" target="_blank" rel="noreferrer">
+          <img src="public/d-pricing.png" alt="Pricing" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Pricing</strong><span>public/d-pricing.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-program-detail.png" target="_blank" rel="noreferrer">
+          <img src="public/d-program-detail.png" alt="Program Detail" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Program Detail</strong><span>public/d-program-detail.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-programs.png" target="_blank" rel="noreferrer">
+          <img src="public/d-programs.png" alt="Programs" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Programs</strong><span>public/d-programs.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/d-signup.png" target="_blank" rel="noreferrer">
+          <img src="public/d-signup.png" alt="Signup" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Signup</strong><span>public/d-signup.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-certificate.png" target="_blank" rel="noreferrer">
+          <img src="public/m-certificate.png" alt="Certificate" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Certificate</strong><span>public/m-certificate.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-community.png" target="_blank" rel="noreferrer">
+          <img src="public/m-community.png" alt="Community" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Community</strong><span>public/m-community.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-course-detail-top.png" target="_blank" rel="noreferrer">
+          <img src="public/m-course-detail-top.png" alt="Course Detail Top" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Course Detail Top</strong><span>public/m-course-detail-top.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-course-detail.png" target="_blank" rel="noreferrer">
+          <img src="public/m-course-detail.png" alt="Course Detail" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Course Detail</strong><span>public/m-course-detail.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-courses.png" target="_blank" rel="noreferrer">
+          <img src="public/m-courses.png" alt="Courses" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Courses</strong><span>public/m-courses.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-home.png" target="_blank" rel="noreferrer">
+          <img src="public/m-home.png" alt="Home" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Home</strong><span>public/m-home.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-login.png" target="_blank" rel="noreferrer">
+          <img src="public/m-login.png" alt="Login" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Login</strong><span>public/m-login.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-pricing.png" target="_blank" rel="noreferrer">
+          <img src="public/m-pricing.png" alt="Pricing" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Pricing</strong><span>public/m-pricing.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="public/m-program-detail.png" target="_blank" rel="noreferrer">
+          <img src="public/m-program-detail.png" alt="Program Detail" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Program Detail</strong><span>public/m-program-detail.png</span></div>
+      </article>
+      </div>
+    </section>
+    <section class="group">
+      <h2>Learner workspace <span>17</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="shot" href="learn/assignment.png" target="_blank" rel="noreferrer">
+          <img src="learn/assignment.png" alt="Assignment" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Assignment</strong><span>learn/assignment.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/assignments.png" target="_blank" rel="noreferrer">
+          <img src="learn/assignments.png" alt="Assignments" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Assignments</strong><span>learn/assignments.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/billing.png" target="_blank" rel="noreferrer">
+          <img src="learn/billing.png" alt="Billing" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Billing</strong><span>learn/billing.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/calendar.png" target="_blank" rel="noreferrer">
+          <img src="learn/calendar.png" alt="Calendar" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Calendar</strong><span>learn/calendar.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/certificate-public.png" target="_blank" rel="noreferrer">
+          <img src="learn/certificate-public.png" alt="Certificate Public" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Certificate Public</strong><span>learn/certificate-public.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/certificates.png" target="_blank" rel="noreferrer">
+          <img src="learn/certificates.png" alt="Certificates" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Certificates</strong><span>learn/certificates.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/community.png" target="_blank" rel="noreferrer">
+          <img src="learn/community.png" alt="Community" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Community</strong><span>learn/community.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/courses-m.png" target="_blank" rel="noreferrer">
+          <img src="learn/courses-m.png" alt="Courses M" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Courses M</strong><span>learn/courses-m.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/live.png" target="_blank" rel="noreferrer">
+          <img src="learn/live.png" alt="Live" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Live</strong><span>learn/live.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/my-courses.png" target="_blank" rel="noreferrer">
+          <img src="learn/my-courses.png" alt="My Courses" loading="lazy" />
+        </a>
+        <div class="cap"><strong>My Courses</strong><span>learn/my-courses.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/overview-m-top.png" target="_blank" rel="noreferrer">
+          <img src="learn/overview-m-top.png" alt="Overview M Top" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Overview M Top</strong><span>learn/overview-m-top.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/overview-m.png" target="_blank" rel="noreferrer">
+          <img src="learn/overview-m.png" alt="Overview M" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Overview M</strong><span>learn/overview-m.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/overview.png" target="_blank" rel="noreferrer">
+          <img src="learn/overview.png" alt="Overview" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Overview</strong><span>learn/overview.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/player-m.png" target="_blank" rel="noreferrer">
+          <img src="learn/player-m.png" alt="Player M" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Player M</strong><span>learn/player-m.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/player.png" target="_blank" rel="noreferrer">
+          <img src="learn/player.png" alt="Player" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Player</strong><span>learn/player.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/quiz.png" target="_blank" rel="noreferrer">
+          <img src="learn/quiz.png" alt="Quiz" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Quiz</strong><span>learn/quiz.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="learn/settings.png" target="_blank" rel="noreferrer">
+          <img src="learn/settings.png" alt="Settings" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Settings</strong><span>learn/settings.png</span></div>
+      </article>
+      </div>
+    </section>
+    <section class="group">
+      <h2>Tutor studio &amp; admin HQ <span>22</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="shot" href="roles/admin-assignments.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-assignments.png" alt="Admin Assignments" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Assignments</strong><span>roles/admin-assignments.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-courses.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-courses.png" alt="Admin Courses" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Courses</strong><span>roles/admin-courses.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-editor-curriculum.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-editor-curriculum.png" alt="Admin Editor Curriculum" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Editor Curriculum</strong><span>roles/admin-editor-curriculum.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-editor-details.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-editor-details.png" alt="Admin Editor Details" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Editor Details</strong><span>roles/admin-editor-details.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-editor-pricing.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-editor-pricing.png" alt="Admin Editor Pricing" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Editor Pricing</strong><span>roles/admin-editor-pricing.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-institutions.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-institutions.png" alt="Admin Institutions" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Institutions</strong><span>roles/admin-institutions.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-learners.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-learners.png" alt="Admin Learners" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Learners</strong><span>roles/admin-learners.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-live.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-live.png" alt="Admin Live" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Live</strong><span>roles/admin-live.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-overview.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-overview.png" alt="Admin Overview" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Overview</strong><span>roles/admin-overview.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-payouts.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-payouts.png" alt="Admin Payouts" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Payouts</strong><span>roles/admin-payouts.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-programs.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-programs.png" alt="Admin Programs" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Programs</strong><span>roles/admin-programs.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-settings.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-settings.png" alt="Admin Settings" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Settings</strong><span>roles/admin-settings.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/admin-subscriptions.png" target="_blank" rel="noreferrer">
+          <img src="roles/admin-subscriptions.png" alt="Admin Subscriptions" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Admin Subscriptions</strong><span>roles/admin-subscriptions.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-classes.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-classes.png" alt="Studio Classes" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Classes</strong><span>roles/studio-classes.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-courses.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-courses.png" alt="Studio Courses" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Courses</strong><span>roles/studio-courses.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-earnings.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-earnings.png" alt="Studio Earnings" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Earnings</strong><span>roles/studio-earnings.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-editor-curriculum.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-editor-curriculum.png" alt="Studio Editor Curriculum" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Editor Curriculum</strong><span>roles/studio-editor-curriculum.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-editor-details.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-editor-details.png" alt="Studio Editor Details" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Editor Details</strong><span>roles/studio-editor-details.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-editor-pricing.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-editor-pricing.png" alt="Studio Editor Pricing" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Editor Pricing</strong><span>roles/studio-editor-pricing.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-grading.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-grading.png" alt="Studio Grading" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Grading</strong><span>roles/studio-grading.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-overview.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-overview.png" alt="Studio Overview" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Overview</strong><span>roles/studio-overview.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="roles/studio-settings.png" target="_blank" rel="noreferrer">
+          <img src="roles/studio-settings.png" alt="Studio Settings" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Studio Settings</strong><span>roles/studio-settings.png</span></div>
+      </article>
+      </div>
+    </section>
+    <section class="group">
+      <h2>PWA install &amp; offline screens <span>5</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="shot" href="pwa/install-dialog-mobile.png" target="_blank" rel="noreferrer">
+          <img src="pwa/install-dialog-mobile.png" alt="Install Dialog Mobile" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Install Dialog Mobile</strong><span>pwa/install-dialog-mobile.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="pwa/install-dialog.png" target="_blank" rel="noreferrer">
+          <img src="pwa/install-dialog.png" alt="Install Dialog" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Install Dialog</strong><span>pwa/install-dialog.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="pwa/offline-help.png" target="_blank" rel="noreferrer">
+          <img src="pwa/offline-help.png" alt="Offline Help" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Offline Help</strong><span>pwa/offline-help.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="pwa/offline-home.png" target="_blank" rel="noreferrer">
+          <img src="pwa/offline-home.png" alt="Offline Home" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Offline Home</strong><span>pwa/offline-home.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="pwa/offline-learn.png" target="_blank" rel="noreferrer">
+          <img src="pwa/offline-learn.png" alt="Offline Learn" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Offline Learn</strong><span>pwa/offline-learn.png</span></div>
+      </article>
+      </div>
+    </section>
+    <section class="group">
+      <h2>UI details &amp; searchable dropdowns <span>16</span></h2>
+      <div class="grid">
+      <article class="card">
+        <a class="shot" href="selects/01-site-sort-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/01-site-sort-open.png" alt="01 Site Sort Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>01 Site Sort Open</strong><span>selects/01-site-sort-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/02-site-institution-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/02-site-institution-open.png" alt="02 Site Institution Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>02 Site Institution Open</strong><span>selects/02-site-institution-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/03-admin-payments-provider-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/03-admin-payments-provider-open.png" alt="03 Admin Payments Provider Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>03 Admin Payments Provider Open</strong><span>selects/03-admin-payments-provider-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/04-admin-courses-filter-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/04-admin-courses-filter-open.png" alt="04 Admin Courses Filter Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>04 Admin Courses Filter Open</strong><span>selects/04-admin-courses-filter-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/05-admin-programs-modal-status-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/05-admin-programs-modal-status-open.png" alt="05 Admin Programs Modal Status Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>05 Admin Programs Modal Status Open</strong><span>selects/05-admin-programs-modal-status-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/06-admin-settings-payout-day-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/06-admin-settings-payout-day-open.png" alt="06 Admin Settings Payout Day Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>06 Admin Settings Payout Day Open</strong><span>selects/06-admin-settings-payout-day-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/07-admin-add-person-role-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/07-admin-add-person-role-open.png" alt="07 Admin Add Person Role Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>07 Admin Add Person Role Open</strong><span>selects/07-admin-add-person-role-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/08-admin-add-person-institution-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/08-admin-add-person-institution-open.png" alt="08 Admin Add Person Institution Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>08 Admin Add Person Institution Open</strong><span>selects/08-admin-add-person-institution-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/09-admin-course-editor-mode-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/09-admin-course-editor-mode-open.png" alt="09 Admin Course Editor Mode Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>09 Admin Course Editor Mode Open</strong><span>selects/09-admin-course-editor-mode-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/09a-admin-course-editor-level-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/09a-admin-course-editor-level-open.png" alt="09a Admin Course Editor Level Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>09a Admin Course Editor Level Open</strong><span>selects/09a-admin-course-editor-level-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/10-tutor-grading-filter-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/10-tutor-grading-filter-open.png" alt="10 Tutor Grading Filter Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>10 Tutor Grading Filter Open</strong><span>selects/10-tutor-grading-filter-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/11-tutor-schedule-course-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/11-tutor-schedule-course-open.png" alt="11 Tutor Schedule Course Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>11 Tutor Schedule Course Open</strong><span>selects/11-tutor-schedule-course-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/12-learner-community-dropdown-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/12-learner-community-dropdown-open.png" alt="12 Learner Community Dropdown Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>12 Learner Community Dropdown Open</strong><span>selects/12-learner-community-dropdown-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/13-mobile-sort-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/13-mobile-sort-open.png" alt="13 Mobile Sort Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>13 Mobile Sort Open</strong><span>selects/13-mobile-sort-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/courses-sort-open.png" target="_blank" rel="noreferrer">
+          <img src="selects/courses-sort-open.png" alt="Courses Sort Open" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Courses Sort Open</strong><span>selects/courses-sort-open.png</span></div>
+      </article>
+      <article class="card">
+        <a class="shot" href="selects/probe-programs.png" target="_blank" rel="noreferrer">
+          <img src="selects/probe-programs.png" alt="Probe Programs" loading="lazy" />
+        </a>
+        <div class="cap"><strong>Probe Programs</strong><span>selects/probe-programs.png</span></div>
+      </article>
+      </div>
+    </section>
+</main>
+<footer><div class="foot"><span><strong>Planode</strong> · standalone PWA · offline-ready · automatic service-worker updates</span><span>Open any card to view the full screenshot.</span></div></footer>
+</body>
+</html>
